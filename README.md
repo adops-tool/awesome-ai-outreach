@@ -72,6 +72,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![github](image/alg_R.png) [PRAW](https://github.com/praw-dev/praw) - Python Reddit API Wrapper for building Reddit monitoring and automation workflows.
 
+![web](image/alg_I.png) [Revenue Scout](https://revenuescout.ai/product/lead-discovery) - Finds public social media conversations about products or services a business offers and drafts replies for review.
+
 ![web](image/alg_I.png) [Syften](https://syften.com) - Monitors communities including Slack, Discourse, and Reddit for keywords.
 
 ## AI Search Visibility (GEO)
