@@ -137,6 +137,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [Snov.io](https://snov.io) - Email finder, verifier, and drip campaign toolkit for prospecting.
 
+![web](image/alg_I.png) [Unlimited Email Finder](https://unlimitedemailfinder.com) - Finds work email addresses from a name and a company domain, by API, bulk CSV upload or MCP.
+
 ![web](image/alg_I.png) [UpLead](https://www.uplead.com) - B2B contact database with built-in email verification and intent filters.
 
 ![web](image/alg_I.png) [Vibe Prospecting](https://www.vibeprospecting.ai/) - Finds and enriches companies and decision-makers using natural-language prompts.
