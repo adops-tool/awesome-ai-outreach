@@ -235,6 +235,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 ## Email Deliverability & Verification
 *Tools that protect sender reputation through warm-up, spam testing, and email verification before campaigns go out.*
 
+![web](image/alg_I.png) [Flatverify](https://flatverify.com) - Email list verification by API, CSV upload and MCP, with valid, invalid, risky and unknown results.
+
 ![web](image/alg_I.png) [Lemwarm](https://www.lemwarm.com) - Email warm-up tool from Lemlist that builds sender reputation before campaigns go out.
 
 ![web](image/alg_I.png) [Mailreach](https://mailreach.co) - Email warm-up and spam-testing service that builds sender reputation.
