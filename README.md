@@ -241,6 +241,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [NeverBounce](https://www.neverbounce.com) - Real-time email verification to clean lists before launching campaigns.
 
+![web](image/alg_I.png) [Unlimited Email Verifier](https://unlimitedemailverifier.com) - Checks email lists by API, CSV upload, MCP or no-code tools and returns a reason with each result.
+
 ![web](image/alg_I.png) [Warmbox](https://warmbox.ai) - Automated email warm-up service with deliverability monitoring and spam recovery.
 
 ![web](image/alg_I.png) [ZeroBounce](https://www.zerobounce.net) - Email validation service that removes invalid and toxic addresses from lists.
