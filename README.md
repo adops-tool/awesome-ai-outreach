@@ -129,6 +129,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [Kaspr](https://www.kaspr.io) - LinkedIn-focused contact finder that returns verified emails and phone numbers.
 
+![web](image/alg_I.png) [LinkedIn Company Employees API](https://apify.com/johnvc/linkedin-company-employees-api) - Lists the people who work at a company from a company name or LinkedIn company URL, with name, title, location and profile URL, filterable by job title and location.
+
 ![web](image/alg_I.png) [LinkedIn Sales Navigator](https://www.linkedin.com/sales/) - LinkedIn's prospecting database with advanced search filters and saved leads.
 
 ![web](image/alg_I.png) [Lusha](https://www.lusha.com) - B2B contact and company data for sales prospecting teams.
