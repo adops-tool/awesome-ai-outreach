@@ -119,6 +119,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [Apollo.io](https://apollo.io) - B2B contact database with built-in enrichment features.
 
+![web](image/alg_I.png) [Argorant](https://argorant.com) - B2B people and company search with work email lookup, an API and a hosted MCP server for AI agents.
+
 ![web](image/alg_I.png) [Clay](https://clay.com) - Spreadsheet-style platform that enriches lead lists using 50+ data providers and AI.
 
 ![web](image/alg_I.png) [Cognism](https://cognism.com) - B2B contact data provider with phone-verified mobile numbers and GDPR-compliant sourcing.
