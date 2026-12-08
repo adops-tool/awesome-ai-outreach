@@ -217,6 +217,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [Regie.ai](https://www.regie.ai) - Autonomous prospecting agents that generate outbound sequences tailored to buyer personas.
 
+![web](image/alg_I.png) [Vendo AI](https://vendo-ai.com) - AI SDR that finds companies from live buying signals such as hiring, funding and new leaders, matches the decision-maker, and runs email and LinkedIn outreach with replies in a built-in CRM.
+
 ## Cold Email Outreach
 *Platforms for sending cold email at scale with sequences, inbox rotation, and deliverability safeguards.*
 
