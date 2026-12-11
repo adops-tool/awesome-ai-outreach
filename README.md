@@ -66,6 +66,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [Keyhole](https://keyhole.co) - Real-time keyword, hashtag, and sentiment tracking across social platforms.
 
+![web](image/alg_I.png) [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Monitors posts and comments on LinkedIn, X, and Reddit, drafts replies, and schedules approved LinkedIn posts.
+
 ![web](image/alg_I.png) [Leado](https://leado.co) - Monitors subreddits for high-intent posts and drafts personalized replies.
 
 ![web](image/alg_I.png) [Mention](https://mention.com) - Real-time monitoring of brand mentions across web, news, and social media.
