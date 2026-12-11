@@ -268,6 +268,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [HeyReach](https://heyreach.io) - Scales LinkedIn outreach safely using multiple sender accounts and centralized inboxes.
 
+![web](image/alg_I.png) [LinkedCamp](https://www.linkedcamp.com) - LinkedIn and email outreach automation with an official remote MCP server and REST API for campaigns, inbox, leads and reports.
+
 ![web](image/alg_I.png) [Octopus CRM](https://octopuscrm.io) - LinkedIn automation Chrome extension with funnel building and a built-in CRM.
 
 ![web](image/alg_I.png) [Waalaxy](https://www.waalaxy.com) - Automated multichannel sequences combining LinkedIn connection requests and cold emails.
