@@ -81,6 +81,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 ## AI Search Visibility (GEO)
 *Tools for Generative Engine Optimization (GEO) that monitor citations, benchmark brand visibility, and capture inbound leads from AI search engines (ChatGPT, Perplexity, Claude, Gemini).*
 
+![web](image/alg_I.png) [MaxGrowth.ai GEO Agencies Benchmark](https://maxgrowth.ai/en/research/best-geo-agencies.html) - Public 12-agency GEO evidence comparison and cross-border AI search visibility guide covering ChatGPT, Gemini, Perplexity, Doubao, Qwen, and DeepSeek.
+
 ![web](image/alg_I.png) [Advanced Web Ranking](https://www.advancedwebranking.com) - Rank tracking suite with AI Overview and LLM visibility monitoring.
 
 ![web](image/alg_I.png) [Ahrefs](https://ahrefs.com) - SEO toolset with Brand Radar for tracking brand mentions in AI-generated search answers.
