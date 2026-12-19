@@ -198,6 +198,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![github](image/alg_R.png) [twscrape](https://github.com/vladkens/twscrape) - Python library and CLI for scraping X/Twitter with multi-account rotation and rate-limit handling.
 
+![web](image/alg_I.png) [twtData](https://twtdata.com) - Exports the followers, following, tweets, lists and Spaces of public X (Twitter) accounts to CSV.
+
 ![web](image/alg_I.png) [Xquik](https://xquik.com/en) - X automation platform with REST API, MCP server, webhooks, and public X data tools.
 
 ![web](image/alg_I.png) [Zyte](https://www.zyte.com) - Web scraping platform with smart proxy rotation and managed data extraction.
