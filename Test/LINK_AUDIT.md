@@ -2,25 +2,42 @@
 
 ## Scope and method
 
-- Branch: `arena/41abdd12-awesome-ai-outreach` (base `d33e53b819b4cafbcbf0248804110bcaf0e8abeb`).
+- Branch: `arena/1f38e659-awesome-ai-outreach` (base `fef372fd5726ebf2e1158cb24e0929ed9215b554`).
 - Audited external URLs in `README.md`, `CODE_OF_CONDUCT.md`, and `CONTRIBUTING.md`, including Markdown link and image destinations.
-- Current inventory: **165 unique external URLs**; the catalog now has **147 entries** after the approved Air.ai removal.
+- Current inventory: **165 unique external URLs**, including intentional examples and prose; the inherited catalog has **147 entries**.
 - HTTP/final-URL checks: direct GitHub `curl -L`, plus the Redirect Check API for non-GitHub URLs. Reader/Jina/Microlink checks were used for content and for 403/520 cases.
-- DNS: **127 current source hosts** and **32 additional redirect/reader/removed-entry hosts** were checked; **159/159 resolved**.
+- DNS: **127 current source hosts** and **160 source/final hosts in the audit tables** were checked; **160/160 resolved**.
 - A status is not treated as a deletion verdict by itself. 403/429, CAPTCHA, proxy failures, TLS errors, timeouts, and cosmetic redirects are kept distinct from confirmed 404/DNS/discontinuation evidence.
 
-## Changes made with user approval
+## Current-pass disposition
 
-- Removed the Air.ai catalog entry because the destination no longer represents the described product and discontinuation/relevance evidence was confirmed.
-- Updated descriptions for GummySearch, Keyhole, Clearbit, Warmly, Warmer.ai, and Writesonic using their current official pages.
-- No entry was removed for a cosmetic redirect, a 403, CAPTCHA, or an inconclusive proxy response.
+- No additional catalog entries were removed in this pass. A link is removed only when there is conclusive evidence that it is broken or non-responsive.
+- Previously approved PR #20 changes remain unchanged: the Air.ai removal and the six official-page description updates are inherited, not new deletions in this pass.
+- 403/429 responses, CAPTCHA, TLS/proxy/timeout errors, login walls, cosmetic redirects, and relevance-only concerns are retained and documented rather than treated as proof of breakage.
 
 ## Results at a glance
 
-- Current HTTP-checked URLs: **164** (all current external URLs except the prose-only `https://r.jina.ai/`).
+- Full audit HTTP-checked URLs: **164** (all current external URLs except the prose-only `https://r.jina.ai/`).
 - **160** current URLs are counted as 200 in the primary/alternate status table (Otterly uses the Googlebot check); **3** are counted by their raw 403 result with independent content confirmation (G2, NeverBounce, Fathom); **1** is the intentional `github.com/org/repo` 404 example.
 - The removed Air.ai URL is reported separately below; it is not counted as a current catalog entry.
 - No current DNS failure and no new confirmed catalog 404 were found.
+- Fresh review rechecked all source DNS records, all GitHub destinations, and the flagged non-GitHub cases. No additional link met the strict deletion threshold.
+
+## Uncertain or dubious links retained
+
+These entries are not deletion candidates under the conservative rule. The complete status and redirect inventory follows below.
+
+| URL | Finding | Disposition |
+| --- | --- | --- |
+| `https://www.g2.com` | Raw checker returned 403; direct reader failed, while Jina returned the G2 homepage. | Retained; bot/proxy failure is not proof of a broken link. |
+| `https://www.neverbounce.com` | Raw checker returned 403; direct and Jina readers returned the current email-verifier page. | Retained; independent content confirms reachability. |
+| `https://www.fathom.video` | Raw checker returned 403; browser/Jina readers finalized at `https://www.fathom.ai/` with Fathom content. | Retained without rewriting the URL; the redirect/reader behavior is uncertain. |
+| `https://otterly.ai` | Raw checker returned 520; Googlebot and direct-reader checks returned 200, while Jina showed a CAPTCHA. | Retained; transient/CDN/CAPTCHA behavior is not deletion evidence. |
+| `https://www.air.ai` | Historical removal from PR #20. It currently returns 301 to `https://air.ai/` and then 200, but the content is unrelated defense-readiness material. | Historical relevance/discontinuation decision retained; this is not a new HTTP failure or a new deletion in this pass. |
+| `https://awesome.re` | Returns 302 to `https://github.com/sindresorhus/awesome#readme`, which returns 200. | Retained; relevant redirect, not a broken destination. |
+| `https://6sense.com` | Returns 200; other readers have shown security-verification pages. | Retained; verification pages are not deletion evidence. |
+| `https://www.linkedin.com/sales/` | Returns 200; readers may show a login wall. | Retained; login requirements are not deletion evidence. |
+| `https://gummysearch.com` | Returns 200 and currently presents GummySearch 2.0; the old Reddit service is closed. | Retained with the inherited updated description. |
 
 ## Per-URL report
 
@@ -32,19 +49,19 @@ DNS is shown as source host / final host. `OK` means the host resolved; it does 
 | `https://github.com/readme-SVG/animated-line/blob/main/STORAGE/line-svg-3D444D.svg` | README.md:5 | OK / OK | 200; https://github.com/readme-SVG/animated-line/blob/main/STORAGE/line-svg-3D444D.svg | GitHub destination reachable; no new issue recorded. |
 | `https://github.com/readme-SVG/animated-line` | README.md:5, CODE_OF_CONDUCT.md:5 | OK / OK | 200; https://github.com/readme-SVG/animated-line | GitHub destination reachable; no new issue recorded. |
 | `https://awesome.re/badge.svg` | README.md:11 | OK / OK | 200; https://awesome.re/badge.svg | Reachable; no new relevance issue recorded in the content pass. |
-| `https://awesome.re` | README.md:11 | OK / OK | 302 → 200; https://github.com/sindresorhus/awesome#readme | 302 → GitHub sindresorhus/awesome#readme; релевантный redirect, удаление не требуется. |
+| `https://awesome.re` | README.md:11 | OK / OK | 302 → 200; https://github.com/sindresorhus/awesome#readme | Relevant 302 redirect to the GitHub awesome list; no removal is required. |
 | `https://img.shields.io/badge/PRs-welcome-brightgreen.svg` | README.md:12, CONTRIBUTING.md:1 | OK / OK | 200; https://img.shields.io/badge/PRs-welcome-brightgreen.svg | Reachable; no new relevance issue recorded in the content pass. |
 | `https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg` | README.md:13, CONTRIBUTING.md:2 | OK / OK | 200; https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg | Reachable; no new relevance issue recorded in the content pass. |
-| `https://6sense.com` | README.md:46 | OK / OK | 200; https://6sense.com/ | HTTP 200 через независимый checker; security-verification страницы не считаются доказательством removals. |
+| `https://6sense.com` | README.md:46 | OK / OK | 200; https://6sense.com/ | HTTP 200 via an independent checker; security-verification pages are not deletion evidence. |
 | `https://bombora.com` | README.md:48 | OK / OK | 200; https://bombora.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://demandbase.com` | README.md:50 | OK / OK | 301 → 200; https://www.demandbase.com/ | Final page reachable; redirect is not deletion evidence. |
-| `https://www.g2.com` | README.md:52 | OK / OK | 403 (raw); reader content: https://www.g2.com/ | HTTP-чекер получил 403, direct reader — HTTP 500; Jina вернула G2 homepage. Bot/proxy failure не является доказательством removals. |
+| `https://www.g2.com` | README.md:52 | OK / OK | 403 (raw); reader content: https://www.g2.com/ | Raw checker returned 403 and the direct reader failed; Jina returned the G2 homepage. Bot/proxy failure is not deletion evidence. |
 | `https://awario.com` | README.md:57 | OK / OK | 200; https://awario.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://brand24.com` | README.md:59 | OK / OK | 200; https://brand24.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://buska.io` | README.md:61 | OK / OK | 301 → 200; https://www.buska.io/ | Final page reachable; redirect is not deletion evidence. |
 | `https://f5bot.com` | README.md:63 | OK / OK | 200; https://f5bot.com/ | Reachable; no new relevance issue recorded in the content pass. |
-| `https://gummysearch.com` | README.md:65 | OK / OK | 200; https://gummysearch.com/ | Описание обновлено: текущая главная представляет GummySearch 2.0; старый Reddit-сервис закрыт. |
-| `https://keyhole.co` | README.md:67 | OK / OK | 200; https://keyhole.co/ | Описание обновлено: social listening интегрирован с Muck Rack. |
+| `https://gummysearch.com` | README.md:65 | OK / OK | 200; https://gummysearch.com/ | Description updated in the inherited PR: the current homepage presents GummySearch 2.0; the old Reddit service is closed. |
+| `https://keyhole.co` | README.md:67 | OK / OK | 200; https://keyhole.co/ | Description updated in the inherited PR: social listening is integrated with Muck Rack. |
 | `https://lead-scorer.com/mcp-server` | README.md:69 | OK / OK | 200; https://lead-scorer.com/mcp-server | Reachable; no new relevance issue recorded in the content pass. |
 | `https://leado.co` | README.md:71 | OK / OK | 200; https://leado.co/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://mention.com` | README.md:73 | OK / OK | 301 → 200; https://mention.com/en/ | Final page reachable; redirect is not deletion evidence. |
@@ -55,19 +72,19 @@ DNS is shown as source host / final host. `OK` means the host resolved; it does 
 | `https://www.advancedwebranking.com` | README.md:86 | OK / OK | 200; https://www.advancedwebranking.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://ahrefs.com` | README.md:88 | OK / OK | 200; https://ahrefs.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://apify.com/johnvc/Google-AI-Overview-API` | README.md:90 | OK / OK | 308 → 200; https://apify.com/johnvc/google-ai-overview-api | Final page reachable; redirect is not deletion evidence. |
-| `https://otterly.ai` | README.md:92 | OK / OK | 520 (default) / 200 (Googlebot); https://otterly.ai/ | Первый GET дал 520; Googlebot-проверка и direct reader дали 200. Jina CAPTCHA не является доказательством removals. |
+| `https://otterly.ai` | README.md:92 | OK / OK | 520 (default) / 200 (Googlebot); https://otterly.ai/ | The initial GET returned 520; Googlebot and direct-reader checks returned 200. Jina CAPTCHA is not deletion evidence. |
 | `https://peec.ai` | README.md:94 | OK / OK | 200; https://peec.ai/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://picked.so` | README.md:96 | OK / OK | 200; https://picked.so/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://www.tryprofound.com/` | README.md:98 | OK / OK | 200; https://www.tryprofound.com/ | Reachable; no new relevance issue recorded in the content pass. |
-| `https://scrunch.com` | README.md:100 | OK / OK | 200; https://scrunch.com/ | HTTP 200; текущий контент AI search visibility/AXP соответствует записи. |
+| `https://scrunch.com` | README.md:100 | OK / OK | 200; https://scrunch.com/ | HTTP 200; current AI search visibility/AXP content matches the catalog entry. |
 | `https://www.semrush.com` | README.md:102 | OK / OK | 200; https://www.semrush.com/ | Reachable; no new relevance issue recorded in the content pass. |
-| `https://clearbit.com` | README.md:107 | OK / OK | 200; https://clearbit.com/ | Описание обновлено: Clearbit by HubSpot для enrichment, buyer intent и visitor identification. |
+| `https://clearbit.com` | README.md:107 | OK / OK | 200; https://clearbit.com/ | Description updated in the inherited PR: Clearbit by HubSpot for enrichment, buyer intent, and visitor identification. |
 | `https://factors.ai` | README.md:109 | OK / OK | 301 → 200; https://www.factors.ai/ | Final page reachable; redirect is not deletion evidence. |
 | `https://www.leadforensics.com` | README.md:111 | OK / OK | 200; https://www.leadforensics.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://www.rb2b.com` | README.md:113 | OK / OK | 200; https://www.rb2b.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://www.snitcher.com` | README.md:115 | OK / OK | 200; https://www.snitcher.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://visitorqueue.com` | README.md:117 | OK / OK | 301 → 200; https://www.leadinfo.com/?utm_source=visitorqueue.com | Final page reachable; redirect is not deletion evidence. |
-| `https://warmly.ai` | README.md:119 | OK / OK | 301 → 200; https://www.warmly.ai/ | Описание обновлено: автономные revenue agents для B2B GTM. |
+| `https://warmly.ai` | README.md:119 | OK / OK | 301 → 200; https://www.warmly.ai/ | Description updated in the inherited PR: autonomous revenue agents for B2B GTM. |
 | `https://apollo.io` | README.md:124 | OK / OK | 301 → 200; https://www.apollo.io/ | Final page reachable; redirect is not deletion evidence. |
 | `https://argorant.com` | README.md:126 | OK / OK | 200; https://argorant.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://clay.com` | README.md:128 | OK / OK | 301 → 200; https://www.clay.com/ | Final page reachable; redirect is not deletion evidence. |
@@ -76,7 +93,7 @@ DNS is shown as source host / final host. `OK` means the host resolved; it does 
 | `https://hunter.io` | README.md:134 | OK / OK | 200; https://hunter.io/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://www.kaspr.io` | README.md:136 | OK / OK | 200; https://www.kaspr.io/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://apify.com/johnvc/linkedin-company-employees-api` | README.md:138 | OK / OK | 200; https://apify.com/johnvc/linkedin-company-employees-api | Reachable; no new relevance issue recorded in the content pass. |
-| `https://www.linkedin.com/sales/` | README.md:140 | OK / OK | 200; https://www.linkedin.com/sales/ | HTTP 200; reader может показывать login wall — это не доказательство removals. |
+| `https://www.linkedin.com/sales/` | README.md:140 | OK / OK | 200; https://www.linkedin.com/sales/ | HTTP 200; readers may show a login wall, which is not deletion evidence. |
 | `https://www.lusha.com` | README.md:142 | OK / OK | 200; https://www.lusha.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://www.peopledatalabs.com` | README.md:144 | OK / OK | 200; https://www.peopledatalabs.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://snov.io` | README.md:146 | OK / OK | 200; https://snov.io/ | Reachable; no new relevance issue recorded in the content pass. |
@@ -95,7 +112,7 @@ DNS is shown as source host / final host. `OK` means the host resolved; it does 
 | `https://geonode.com` | README.md:175 | OK / OK | 200; https://geonode.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://github.com/Mahanaicoach/google-maps-scraper-kit` | README.md:177 | OK / OK | 200; https://github.com/Mahanaicoach/google-maps-scraper-kit | GitHub destination reachable; no new issue recorded. |
 | `https://github.com/jina-ai/reader` | README.md:179 | OK / OK | 200; https://github.com/jina-ai/reader | GitHub destination reachable; no new issue recorded. |
-| `https://r.jina.ai/` | README.md:179 | OK / — | — (prose) | Проза в README (line 179), не catalog resource link; HTTP как ресурс не проверялся. |
+| `https://r.jina.ai/` | README.md:179 | OK / — | — (prose) | Prose in README line 179, not a catalog resource link; no resource HTTP check was required. |
 | `https://github.com/joeyism/linkedin_scraper` | README.md:181 | OK / OK | 200; https://github.com/joeyism/linkedin_scraper | GitHub destination reachable; no new issue recorded. |
 | `https://github.com/nanobrowser/nanobrowser` | README.md:183 | OK / OK | 200; https://github.com/nanobrowser/nanobrowser | GitHub destination reachable; no new issue recorded. |
 | `https://www.octoparse.com` | README.md:185 | OK / OK | 200; https://www.octoparse.com/ | Reachable; no new relevance issue recorded in the content pass. |
@@ -130,7 +147,7 @@ DNS is shown as source host / final host. `OK` means the host resolved; it does 
 | `https://flatverify.com` | README.md:252 | OK / OK | 200; https://flatverify.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://www.lemwarm.com` | README.md:254 | OK / OK | 200; https://www.lemwarm.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://mailreach.co` | README.md:256 | OK / OK | 301 → 200; https://www.mailreach.co/ | Final page reachable; redirect is not deletion evidence. |
-| `https://www.neverbounce.com` | README.md:258 | OK / OK | 403 (raw); reader content: https://www.neverbounce.com/ | HTTP-чекер получил 403; direct и Jina readers вернули текущий email-verifier контент. Не удалять. |
+| `https://www.neverbounce.com` | README.md:258 | OK / OK | 403 (raw); reader content: https://www.neverbounce.com/ | Raw checker returned 403; direct and Jina readers returned the current email-verifier content. Do not remove. |
 | `https://unlimitedemailverifier.com` | README.md:260 | OK / OK | 200; https://unlimitedemailverifier.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://warmbox.ai` | README.md:262 | OK / OK | 301 → 200; https://www.warmbox.ai/ | Final page reachable; redirect is not deletion evidence. |
 | `https://www.zerobounce.net` | README.md:264 | OK / OK | 200; https://www.zerobounce.net/ | Reachable; no new relevance issue recorded in the content pass. |
@@ -145,7 +162,7 @@ DNS is shown as source host / final host. `OK` means the host resolved; it does 
 | `https://www.bhuman.ai` | README.md:288 | OK / OK | 200; https://www.bhuman.ai/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://www.d-id.com` | README.md:290 | OK / OK | 200; https://www.d-id.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://www.heygen.com` | README.md:292 | OK / OK | 200; https://www.heygen.com/ | Reachable; no new relevance issue recorded in the content pass. |
-| `https://www.sendpotion.com` | README.md:294 | OK / OK | 200; https://www.sendpotion.com/ | HTTP 200; canonical — https://sendpotion.com/, HTTP redirect не зафиксирован. |
+| `https://www.sendpotion.com` | README.md:294 | OK / OK | 200; https://www.sendpotion.com/ | HTTP 200; canonical is https://sendpotion.com/, with no HTTP redirect recorded. |
 | `https://www.sendspark.com` | README.md:296 | OK / OK | 200; https://www.sendspark.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://www.synthesia.io` | README.md:298 | OK / OK | 200; https://www.synthesia.io/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://www.tavus.io` | README.md:300 | OK / OK | 200; https://www.tavus.io/ | Reachable; no new relevance issue recorded in the content pass. |
@@ -157,7 +174,7 @@ DNS is shown as source host / final host. `OK` means the host resolved; it does 
 | `https://www.workforcewave.com` | README.md:315 | OK / OK | 200; https://www.workforcewave.com/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://aircall.io` | README.md:320 | OK / OK | 200; https://aircall.io/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://www.dialpad.com` | README.md:322 | OK / OK | 200; https://www.dialpad.com/ | Reachable; no new relevance issue recorded in the content pass. |
-| `https://www.fathom.video` | README.md:324 | OK / OK | 403 (raw); reader final 200: https://www.fathom.ai/ | HTTP-чекер получил 403; direct/Jina readers финализировались на https://www.fathom.ai/ с Fathom контентом. Redirect note, не основание для удаления. |
+| `https://www.fathom.video` | README.md:324 | OK / OK | 403 (raw); reader final 200: https://www.fathom.ai/ | Raw checker returned 403; direct/Jina readers finalized at https://www.fathom.ai/ with Fathom content. This is not deletion evidence. |
 | `https://fireflies.ai` | README.md:326 | OK / OK | 200; https://fireflies.ai/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://www.gong.io` | README.md:328 | OK / OK | 200; https://www.gong.io/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://www.justcall.io` | README.md:330 | OK / OK | 301 → 200; https://justcall.io/ | Final page reachable; redirect is not deletion evidence. |
@@ -168,8 +185,8 @@ DNS is shown as source host / final host. `OK` means the host resolved; it does 
 | `https://jasper.ai` | README.md:343 | OK / OK | 301 → 200; https://www.jasper.ai/ | Final page reachable; redirect is not deletion evidence. |
 | `https://lavender.ai` | README.md:345 | OK / OK | 200; https://lavender.ai/ | Reachable; no new relevance issue recorded in the content pass. |
 | `https://taplio.com` | README.md:347 | OK / OK | 200; https://taplio.com/ | Reachable; no new relevance issue recorded in the content pass. |
-| `https://warmer.ai` | README.md:349 | OK / OK | 200; https://warmer.ai/ | Описание обновлено: B2B lead enrichment и personalized outreach. |
-| `https://writesonic.com` | README.md:351 | OK / OK | 200; https://writesonic.com/ | Описание обновлено: AI search visibility и контент для GEO/AEO. |
+| `https://warmer.ai` | README.md:349 | OK / OK | 200; https://warmer.ai/ | Description updated in the inherited PR: B2B lead enrichment and personalized outreach. |
+| `https://writesonic.com` | README.md:351 | OK / OK | 200; https://writesonic.com/ | Description updated in the inherited PR: AI search visibility and content for GEO/AEO. |
 | `https://github.com/activepieces/activepieces` | README.md:356 | OK / OK | 200; https://github.com/activepieces/activepieces | GitHub destination reachable; no new issue recorded. |
 | `https://github.com/automatisch/automatisch` | README.md:358 | OK / OK | 200; https://github.com/automatisch/automatisch | GitHub destination reachable; no new issue recorded. |
 | `https://github.com/FlowiseAI/Flowise` | README.md:360 | OK / OK | 200; https://github.com/FlowiseAI/Flowise | GitHub destination reachable; no new issue recorded. |
@@ -191,14 +208,16 @@ DNS is shown as source host / final host. `OK` means the host resolved; it does 
 | `https://img.shields.io/badge/Be-Kind-brightgreen?style=for-the-badge&logo=heart&logoColor=white` | CODE_OF_CONDUCT.md:4 | OK / OK | 200; https://img.shields.io/badge/Be-Kind-brightgreen?style=for-the-badge&logo=heart&logoColor=white | Reachable; no new relevance issue recorded in the content pass. |
 | `https://github.com/readme-SVG/animated-line/blob/main/STORAGE/line-svg-4BAAAA.svg` | CODE_OF_CONDUCT.md:5 | OK / OK | 200; https://github.com/readme-SVG/animated-line/blob/main/STORAGE/line-svg-4BAAAA.svg | GitHub destination reachable; no new issue recorded. |
 | `https://github.com/adops-tool/awesome-ai-outreach/issues` | CODE_OF_CONDUCT.md:33 | OK / OK | 200; https://github.com/adops-tool/awesome-ai-outreach/issues | GitHub destination reachable; no new issue recorded. |
-| `https://github.com/org/repo` | CONTRIBUTING.md:29 | OK / OK | 404; https://github.com/org/repo | Intentional fenced example в CONTRIBUTING; ожидаемый 404, не resource каталога. |
-| `https://example.com` | CONTRIBUTING.md:31 | OK / OK | 200; https://example.com/ | Intentional fenced example в CONTRIBUTING; URL доступен. |
+| `https://github.com/org/repo` | CONTRIBUTING.md:29 | OK / OK | 404; https://github.com/org/repo | Intentional fenced example in CONTRIBUTING; the expected 404 is not a catalog-resource defect. |
+| `https://example.com` | CONTRIBUTING.md:31 | OK / OK | 200; https://example.com/ | Intentional fenced example in CONTRIBUTING; the URL is reachable. |
 
-## Removed during this audit
+## Historical removals (inherited from PR #20)
+
+The following entry was removed before this pass and is not counted as a new deletion.
 
 | URL | Location | DNS | HTTP / final redirect | Content / classification |
 | --- | --- | --- | --- | --- |
-| `https://www.air.ai` | README.md (removed) | OK / OK | 301 → 200; https://air.ai/ | Удалена: текущий домен показывает defense-readiness, а не прежний AI call-агент. FTC объявила о settlement/proposed order 24.03.2026; это не HTTP 404. |
+| `https://www.air.ai` | README.md (removed) | OK / OK | 301 → 200; https://air.ai/ | Removed in the inherited PR: the current domain shows defense-readiness content instead of the former AI call agent. FTC announced a settlement/proposed order on 2026-03-24; this is not an HTTP 404. |
 
 ## Evidence and limitations
 
