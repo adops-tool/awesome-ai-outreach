@@ -219,6 +219,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [Artisan](https://artisan.co) - AI B2B SDR platform (Ava) that consolidates lead data, personalized email writing, and automated booking.
 
+![web](image/alg_I.png) [Autotouch AI](https://www.autotouch.ai) - AI-first B2B sales engagement platform with Research Tables, 5-provider verified email and mobile enrichment, multichannel sequences (email, LinkedIn, 6-line AI parallel dialer) with human-in-the-loop approval before outreach goes out, 2-way Attio & HubSpot sync, and Connected Apps MCP.
+
 ![web](image/alg_I.png) [MimikFlow](https://mimikflow.com) - AI SDR for LinkedIn that finds prospects from buying signals, sends connection requests and follow-ups, handles replies and objections, and books meetings.
 
 ![web](image/alg_I.png) [Overloop](https://overloop.com) - AI outbound platform (formerly Prospect.io) with prospecting, multichannel sequences, and pipeline management.
