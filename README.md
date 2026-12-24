@@ -85,6 +85,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [Ahrefs](https://ahrefs.com) - SEO toolset with Brand Radar for tracking brand mentions in AI-generated search answers.
 
+![web](image/alg_I.png) [AI Overview Scraper (Apify)](https://apify.com/johnvc/Google-AI-Overview-API) - Unofficial scraper that returns the Google AI Overview answer for a query with its cited sources as JSON, for checking which pages and brands get cited.
+
 ![web](image/alg_I.png) [Otterly AI](https://otterly.ai) - Monitors brand visibility and citations in ChatGPT, Perplexity, and Google AI Overviews.
 
 ![web](image/alg_I.png) [Peec AI](https://peec.ai) - Measures brand visibility, sentiment, and share of voice in LLM responses.
