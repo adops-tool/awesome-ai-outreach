@@ -110,8 +110,6 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [Lead Forensics](https://www.leadforensics.com) - Identifies anonymous companies visiting a site through reverse IP lookup.
 
-![web](image/alg_I.png) [Leadfeeder](https://www.dealfront.com/leadfeeder) - Identifies anonymous company traffic and scores leads based on on-site engagement.
-
 ![web](image/alg_I.png) [RB2B](https://www.rb2b.com) - Identifies website visitors as verified LinkedIn profiles and pushes them to Slack or CRM in real time.
 
 ![web](image/alg_I.png) [Snitcher](https://www.snitcher.com) - B2B website tracking that identifies companies browsing a site and the pages they read.
@@ -150,8 +148,6 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 ![web](image/alg_I.png) [Unlimited Email Finder](https://unlimitedemailfinder.com) - Finds work email addresses from a name and a company domain, by API, bulk CSV upload or MCP.
 
 ![web](image/alg_I.png) [UpLead](https://www.uplead.com) - B2B contact database with built-in email verification and intent filters.
-
-![web](image/alg_I.png) [Vibe Prospecting](https://www.vibeprospecting.ai/) - Finds and enriches companies and decision-makers using natural-language prompts.
 
 ![web](image/alg_I.png) [Voila Norbert](https://www.voilanorbert.com) - Email finder that looks up addresses from names and company domains.
 

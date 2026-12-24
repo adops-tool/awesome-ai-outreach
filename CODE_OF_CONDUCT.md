@@ -30,7 +30,7 @@ This policy applies to this repository ([adops-tool/awesome-ai-outreach](https:/
 
 If you witness or experience behavior that violates this Code of Conduct, please report it:
 
-* **Direct message** — reach out to the maintainers on Discussions: [adops-tool/awesome-ai-outreach](https://github.com/adops-tool/awesome-ai-outreach/discussions)
+* **GitHub Issues** — report issues through [adops-tool/awesome-ai-outreach](https://github.com/adops-tool/awesome-ai-outreach/issues)
 * **GitHub Private Security Advisory** — if the situation calls for it
 
 All reports will be handled with discretion. I'll review the situation and take whatever action seems appropriate, which may include a warning, temporary restriction, or permanent removal from the project space.
