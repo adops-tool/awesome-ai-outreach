@@ -291,6 +291,7 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [HeyGen](https://www.heygen.com) - Video AI platform that generates personalized video sales pitches at scale.
 
+![web](image/alg_I.png) [MartLLM](https://martllm.com) - One API and MCP server for paid image, video, music and speech models; a quote call prices the next request and the call runs under that ceiling.
 ![web](image/alg_I.png) [Potion](https://www.sendpotion.com) - AI video generation platform specifically designed for B2B cold outreach campaigns.
 
 ![web](image/alg_I.png) [Sendspark](https://www.sendspark.com) - Dynamic AI video outreach tool that records custom backgrounds (prospect's site or LinkedIn) with personalized intros.
