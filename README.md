@@ -304,6 +304,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 ## AI Voice Agents
 *AI agents that can speak to prospects or handle inbound calls, and platforms for building custom voice assistants.*
 
+![web](image/alg_I.png) [60db](https://60db.ai) - Voice AI platform with text-to-speech, speech-to-text, voice cloning and an LLM chat API for building voice agents.
+
 ![web](image/alg_I.png) [Bland AI](https://bland.ai) - Realistic AI phone calling agents that can handle complex conversations.
 
 ![web](image/alg_I.png) [Retell AI](https://www.retellai.com) - Low-latency platform for building custom AI phone agents.
