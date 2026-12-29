@@ -123,6 +123,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 ## Contact & Company Data
 *B2B databases and enrichment tools that turn a company name or profile into verified contact data.*
 
+![web](image/alg_I.png) [Airscale](https://airscale.io) - Builds B2B prospect lists, finds verified emails and phone numbers through waterfall enrichment, and researches leads with AI agents.
+
 ![web](image/alg_I.png) [Apollo.io](https://apollo.io) - B2B contact database with built-in enrichment features.
 
 ![web](image/alg_I.png) [Argorant](https://argorant.com) - B2B people and company search with work email lookup, an API and a hosted MCP server for AI agents.
