@@ -131,6 +131,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [Cognism](https://cognism.com) - B2B contact data provider with phone-verified mobile numbers and GDPR-compliant sourcing.
 
+![web](image/alg_I.png) [DafTipul B2B Website Enricher](https://apify.com/daftipul_studio/b2b-website-contact-tech-enricher) - Extracts public business contacts, email DNS records and website technologies from company domains.
+
 ![web](image/alg_I.png) [Dropcontact](https://dropcontact.com) - GDPR-compliant contact enrichment and email finding API.
 
 ![web](image/alg_I.png) [Hunter.io](https://hunter.io) - Finds and verifies email addresses by domain or a person's name.
