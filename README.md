@@ -223,6 +223,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [FirstSales](https://firstsales.io) - AI SDR for cold email that finds leads, researches each prospect, writes personalized emails and sends sequences from connected mailboxes.
 
+![web](image/alg_I.png) [meman](https://meman.si) - One workspace for the whole sales motion: publishes the site, finds the companies that should be buying with the decision maker's name and contact details, sends the first email from your own domain, records and transcribes the calls, and keeps the CRM.
+
 ![web](image/alg_I.png) [MimikFlow](https://mimikflow.com) - AI SDR for LinkedIn that finds prospects from buying signals, sends connection requests and follow-ups, handles replies and objections, and books meetings.
 
 ![web](image/alg_I.png) [Overloop](https://overloop.com) - AI outbound platform (formerly Prospect.io) with prospecting, multichannel sequences, and pipeline management.
