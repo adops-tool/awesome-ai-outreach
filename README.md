@@ -198,6 +198,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![github](image/alg_R.png) [Skyvern](https://github.com/Skyvern-AI/skyvern) - Automates browser-based workflows using computer vision and LLMs instead of brittle selectors.
 
+![web](image/alg_I.png) [SocialScrape](https://socialscrape.dev) - API and hosted MCP server that returns profiles, posts, comments, search results, ad libraries and transcripts from 29 social platforms in one JSON format.
+
 ![github](image/alg_R.png) [Stagehand](https://github.com/browserbase/stagehand) - SDK from Browserbase for extracting data and interacting with any site using AI.
 
 ![github](image/alg_R.png) [twscrape](https://github.com/vladkens/twscrape) - Python library and CLI for scraping X/Twitter with multi-account rotation and rate-limit handling.
