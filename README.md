@@ -147,6 +147,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [PeopleDataLabs](https://www.peopledatalabs.com) - Person and company data API for building prospecting products.
 
+![web](image/alg_I.png) [Real Data](https://realdatahq.com) - Lists of the companies that run a given website tool, with the decision maker and work email where the company publishes them, plus a tech stack API and MCP server.
+
 ![web](image/alg_I.png) [Snov.io](https://snov.io) - Email finder, verifier, and drip campaign toolkit for prospecting.
 
 ![web](image/alg_I.png) [Unlimited Email Finder](https://unlimitedemailfinder.com) - Finds work email addresses from a name and a company domain, by API, bulk CSV upload or MCP.
