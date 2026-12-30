@@ -80,6 +80,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [Syften](https://syften.com) - Monitors communities including Slack, Discourse, and Reddit for keywords.
 
+![web](image/alg_I.png) [XFeedAPI](https://xfeedapi.com/docs/x-realtime-monitoring-webhooks) - Tracks new posts from selected X accounts and sends alerts to Slack or signed webhooks.
+
 ## AI Search Visibility (GEO)
 *Tools for Generative Engine Optimization (GEO) that monitor citations, benchmark brand visibility, and capture inbound leads from AI search engines (ChatGPT, Perplexity, Claude, Gemini).*
 
