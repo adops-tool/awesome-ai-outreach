@@ -365,6 +365,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![github](image/alg_R.png) [Activepieces](https://github.com/activepieces/activepieces) - Open-source automation platform with AI workflows and a large library of MCP servers.
 
+![web](image/alg_I.png) [aiFetchly](https://www.aifetchly.com) - Open-source, local-first desktop AI agent for research and customer-communication workflows.
+
 ![github](image/alg_R.png) [Automatisch](https://github.com/automatisch/automatisch) - Open-source Zapier alternative for building workflow automations.
 
 ![github](image/alg_R.png) [Flowise](https://github.com/FlowiseAI/Flowise) - Drag-and-drop builder for AI agents and LLM workflows.
