@@ -354,6 +354,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [Lavender](https://lavender.ai) - AI email coach that grades email copy inside Gmail and Outlook.
 
+![web](image/alg_I.png) [Seb AI](https://sebaioffical.lovable.app) - Free AI chat by Seb AI Inc, no sign-up needed; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, Seb AI Studio, API with tools+reasoning.
+
 ![web](image/alg_I.png) [Taplio](https://taplio.com) - AI content generation for building a personal brand and generating inbound leads on LinkedIn.
 
 ![web](image/alg_I.png) [Warmer.ai](https://warmer.ai) - AI-powered B2B lead enrichment and personalized outreach messages based on prospect and company data.
